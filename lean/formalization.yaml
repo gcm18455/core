@@ -72,3 +72,31 @@ packages:
         symbol: MonetaryInvariants.merkle_binding_soundness
         statement_def: MonetaryInvariants.MerkleBindingSoundnessStmt
         status: verified
+
+  - name: mersenne31
+    path: lean/mersenne31
+    vector_export_exe: export-vectors
+    verified_vectors_file: vectors/mersenne31_vectors.json
+    sparse_checkout_paths:
+      - lean/mersenne31
+    editable_proof_files:
+      - lean/mersenne31/Mersenne31/Basic.lean
+    theorems:
+      - id: fast_reduce_correct
+        symbol: Mersenne31.fastReduce_eq_mod
+        status: verified
+      - id: mul_eq_mod
+        symbol: Mersenne31.mul_eq_mod
+        status: verified
+      - id: add_assoc
+        symbol: Mersenne31.add_assoc
+        status: verified
+      - id: mul_assoc
+        symbol: Mersenne31.mul_assoc
+        status: verified
+      - id: left_distrib
+        symbol: Mersenne31.left_distrib
+        status: verified
+      - id: right_distrib
+        symbol: Mersenne31.right_distrib
+        status: verified
