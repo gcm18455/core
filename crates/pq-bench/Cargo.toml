@@ -1,1 +1,16 @@
-# placeholder - replaced by file upload
+[package]
+name = "pq-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Clean-room Rust benchmark harness for conservative hash-based post-quantum signatures (WOTS+ and XMSS) informing RFC-003"
+
+[[bin]]
+name = "pq-bench"
+path = "src/main.rs"
+
+[dependencies]
+# Intentionally zero external dependencies: SHA-256, WOTS+ and XMSS are
+# implemented clean-room in this crate so `cargo deny` trivially passes
+# the G0 license gate (MIT / Apache-2.0 only).
